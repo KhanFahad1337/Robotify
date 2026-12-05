@@ -88,6 +88,8 @@
   color:var(--cyan);background:rgba(0,212,255,0.05);text-transform:uppercase;
 }
 .pb-cta{width:100%;justify-content:center;text-align:center;}
+.pb-video-wrap{max-width:920px;margin:44px auto 0;}
+.pb-video{width:100%;aspect-ratio:16/9;border-radius:14px;border:1px solid rgba(0,212,255,.28);box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 60px rgba(0,212,255,.12);background:#04101a;display:block;object-fit:cover;pointer-events:none;}
 .pb-wave{animation:pb-wave 2.2s ease-in-out infinite;}
 @keyframes pb-wave{0%{opacity:.15;}50%{opacity:1;}100%{opacity:.15;}}
 .whatsapp-btn{
@@ -279,6 +281,21 @@
         <a class="btn-primary pb-cta" href="https://wa.me/923337085256?text=Hi Robotify! I want the price of the Power Bank 10000mAh. Please send today's price and delivery info." target="_blank" rel="noopener">Get Price →</a>
       </div>
     </article>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- VIDEO -->
+<section class="page-section dark">
+  <div class="sec-eye">See It In Action</div>
+  <h2 class="sec-title">Real Hardware. <span>Real Backup.</span></h2>
+  <p class="sec-desc">Watch our power banks doing what they do best — keeping devices running when the power goes out.</p>
+  <div class="pb-video-wrap reveal">
+    <video class="pb-video" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="Robotify power bank demo video">
+      <source src="powerbanks/demo.mp4" type="video/mp4"/>
+      Your browser does not support the video tag. <a href="powerbanks/demo.mp4">Download the demo video</a>.
+    </video>
   </div>
 </section>
 
