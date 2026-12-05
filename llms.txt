@@ -10,6 +10,10 @@ All prices are shared on WhatsApp (+92 333 708 5256) - there is no online checko
 - [Mini UPS vs Power Bank vs UPS](https://robotify.pk/blog/mini-ups-vs-power-bank.html): side-by-side comparison and which backup option a router actually needs
 - [Router Backup Runtime Hours](https://robotify.pk/blog/router-backup-hours.html): Wh formula for computing how long a power bank runs a 6W-12W router
 - [WiFi During Load-Shedding](https://robotify.pk/blog/load-shedding-router-backup.html): every realistic way to keep internet alive during power cuts
+- [Dust Effect on Solar Output](https://robotify.pk/blog/does-dust-affect-solar-output.html): how much power dust soiling costs solar panels and how to win it back
+- [Solar Panel Cleaning Frequency](https://robotify.pk/blog/how-often-clean-solar-panels.html): how often to clean solar panels in dusty cities like Karachi
+- [How to Clean Solar Panels](https://robotify.pk/blog/how-to-clean-solar-panels.html): safe step-by-step cleaning guide and what to avoid
+- [Robot vs Manual Solar Cleaning](https://robotify.pk/blog/robot-vs-manual-solar-cleaning.html): comparison of manual, hose and robotic panel cleaning
 
 ## Products
 
