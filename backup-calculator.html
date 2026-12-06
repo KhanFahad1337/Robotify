@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7TGBLDD88B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if (location.hostname === 'robotify.pk' || location.hostname === 'www.robotify.pk') gtag('config', 'G-7TGBLDD88B');
+</script>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Router Backup Hours Calculator — How Long Will Your WiFi Last? | Robotify</title>
+<meta name="description" content="Free router backup calculator — see how many hours a power bank will run your WiFi router during load shedding. Enter mAh, voltage and router watts, get runtime instantly. By Robotify, Karachi."/>
+<meta name="theme-color" content="#020608"/>
+<link rel="canonical" href="https://robotify.pk/backup-calculator.html"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Robotify"/>
+<meta property="og:title" content="Router Backup Hours Calculator — How Long Will Your WiFi Last?"/>
+<meta property="og:description" content="How long will your WiFi last on a power bank? Enter mAh, voltage and router watts — get runtime in hours and minutes instantly. Free tool by Robotify."/>
+<meta property="og:url" content="https://robotify.pk/backup-calculator.html"/>
+<meta property="og:image" content="https://robotify.pk/Robotify-og.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Router Backup Hours Calculator — How Long Will Your WiFi Last?"/>
+<meta name="twitter:description" content="How long will your WiFi last on a power bank? Enter mAh, voltage and router watts — get runtime in hours and minutes instantly. Free tool by Robotify."/>
+<meta name="twitter:image" content="https://robotify.pk/Robotify-og.png"/>
+<link rel="icon" href="favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/png" href="favicon-192.png" sizes="192x192"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link rel="manifest" href="site.webmanifest"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;600;700;900&family=Inter:wght@300;400;500&display=swap"/>
+<link rel="stylesheet" href="shared.css"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Router Backup Hours Calculator",
+  "url": "https://robotify.pk/backup-calculator.html",
+  "description": "Free calculator that estimates how many hours a power bank will run a WiFi router during load shedding. Enter battery capacity in mAh, battery voltage and router power draw to get runtime in hours and minutes.",
+  "applicationCategory": "Utilities",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "publisher": {"@id": "https://robotify.pk/#organization"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How many hours will a 20000mAh power bank run a router?", "acceptedAnswer": {"@type": "Answer", "text": "A 20000mAh power bank at 3.7V stores about 74Wh (20000 ÷ 1000 × 3.7). After allowing ~85% conversion efficiency you get roughly 63Wh usable, and an 8W WiFi router runs on that for about 7 hours 52 minutes — expect 7 to 8 hours in real use. Add an ONT and the combined draw is about 13W, which drops the same pack to roughly 4 hours 50 minutes."}},
+    {"@type": "Question", "name": "Does mAh or Wh matter more?", "acceptedAnswer": {"@type": "Answer", "text": "Wh matters more. mAh only counts charge at a specific voltage, so a 20000mAh 3.7V pack (74Wh) holds far less energy than a 20000mAh 12V pack (240Wh). Convert to Wh first — then every battery is easy to compare, and dividing by watts gives runtime directly."}},
+    {"@type": "Question", "name": "What shortens runtime?", "acceptedAnswer": {"@type": "Answer", "text": "Conversion losses, battery age, heat and load. We budget 85% for the boost conversion to your router's 9V or 12V input — real circuits lose 10-20%, more on cheap packs or hot days. A busy router under heavy WiFi traffic, an ONT, or a phone charging from the same pack all eat into the hours too."}},
+    {"@type": "Question", "name": "Can it run a router and ONT together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — if the pack can supply the combined draw. A typical WiFi router (~8W) plus an ONT (~5W) is about 13W, so a 20000mAh 3.7V pack gives roughly 4 hours 50 minutes of combined backup. Check that the pack's DC output also covers both devices' voltage and current."}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://robotify.pk/"},
+    {"@type": "ListItem", "position": 2, "name": "Backup Calculator", "item": "https://robotify.pk/backup-calculator.html"}
+  ]
+}
+</script>
+<style>
+/* Breadcrumb */
+.crumbs{position:static;height:auto;background:none;border-bottom:none;box-shadow:none;justify-content:flex-start;max-width:1280px;margin:68px auto 0;padding:16px 52px 0;font-family:'Rajdhani',sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+.crumbs a{color:var(--muted);text-decoration:none;transition:color .2s;}
+.crumbs a:hover{color:var(--cyan);}
+.crumbs .sep{color:rgba(0,212,255,.5);}
+.crumbs [aria-current]{color:#dcecf5;}
+@media(max-width:760px){.crumbs{padding:12px 20px 0;}}
+
+/* One-line answer note */
+.note{border-left:3px solid var(--cyan);background:rgba(0,212,255,.06);padding:14px 18px;border-radius:0 8px 8px 0;font-size:14.5px;line-height:1.75;color:#bfe6f5;margin:0 0 20px;}
+
+/* Calculator */
+.calc-card{max-width:1020px;margin:0 auto;padding:32px;border-radius:16px;background:linear-gradient(165deg,rgba(0,212,255,0.07),rgba(255,255,255,0.015));border:1px solid rgba(0,212,255,0.28);box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 60px rgba(0,212,255,.10);}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start;}
+.calc-fields{display:flex;flex-direction:column;gap:18px;}
+.calc-field label{display:block;font-family:'Rajdhani',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#dcecf5;margin-bottom:8px;}
+.calc-field .hint{display:block;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:0;text-transform:none;color:var(--muted);line-height:1.6;margin-top:7px;}
+.calc-field input,.calc-field select{width:100%;padding:12px 14px;border-radius:8px;border:1px solid rgba(0,212,255,0.25);background:rgba(4,16,26,0.85);color:#e8f4fa;font-family:'Rajdhani',sans-serif;font-size:16px;font-weight:600;outline:none;transition:border-color .2s,box-shadow .2s;}
+.calc-field input:focus,.calc-field select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,212,255,0.15);}
+.calc-out{padding:28px 26px;border-radius:12px;background:linear-gradient(165deg,rgba(0,212,255,0.08),rgba(255,255,255,0.015));border:1px solid rgba(0,212,255,0.3);text-align:center;}
+.calc-out .out-label{font-family:'Rajdhani',sans-serif;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);}
+.calc-big{font-family:'Orbitron',monospace;font-weight:700;color:var(--cyan);font-size:clamp(1.55rem,3.2vw,2.15rem);line-height:1.15;margin:12px 0 18px;}
+.calc-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,0.08);font-family:'Rajdhani',sans-serif;font-size:14px;font-weight:600;letter-spacing:.03em;color:var(--muted);text-align:left;}
+.calc-row b{font-family:'Orbitron',monospace;font-size:15px;font-weight:600;color:#e8f4fa;}
+.calc-note{font-family:'Inter',sans-serif;font-size:12px;color:var(--muted);line-height:1.7;margin:14px 0 0;}
+
+/* Prose */
+.prose-block{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:18px;}
+.prose-block p{font-size:15px;color:var(--muted);line-height:1.9;margin:0;}
+.prose-block p a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px;}
+.prose-block code{font-family:'Orbitron',monospace;font-size:12.5px;color:#bfe6f5;background:rgba(0,212,255,0.07);border:1px solid rgba(0,212,255,0.2);border-radius:4px;padding:2px 7px;}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:820px;margin:44px auto 0;}
+.faq-item{border:1px solid var(--glass-border);border-radius:10px;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,0.04),rgba(255,255,255,0.015));backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);}
+.faq-item summary{cursor:pointer;list-style:none;padding:18px 48px 18px 20px;position:relative;font-family:'Rajdhani',sans-serif;font-size:15px;font-weight:700;letter-spacing:.03em;color:#dcecf5;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:'+';position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--cyan);font-size:20px;font-weight:400;transition:transform .25s;}
+.faq-item[open] summary::after{transform:translateY(-50%) rotate(45deg);}
+.faq-item[open]{border-color:rgba(0,212,255,0.3);}
+.faq-item p{padding:0 20px 18px;font-size:14px;color:var(--muted);line-height:1.8;margin:0;}
+
+.whatsapp-btn{display:flex;align-items:center;gap:10px;font-family:'Rajdhani',sans-serif;font-size:14px;font-weight:700;letter-spacing:.1em;padding:13px 24px;background:#25d366;color:#000;border:none;cursor:pointer;text-transform:uppercase;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);transition:all .25s;text-decoration:none;justify-content:center;}
+.whatsapp-btn:hover{background:#1fb858;box-shadow:0 0 24px rgba(37,211,102,.35);transform:translateY(-2px);}
+
+@media(max-width:960px){
+  .page-section{padding:72px 20px;}
+}
+@media(max-width:760px){
+  .calc-grid{grid-template-columns:1fr;}
+  .calc-card{padding:24px 18px;}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="cur"></div><div id="cur-r"></div>
+<canvas id="cvs"></canvas>
+
+<nav>
+  <a class="nav-logo" href="index.html"><img src="Robotify.png" alt="Robotify"/><span class="nav-wordmark">ROBOTIFY</span></a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="powerbanks.html">Power Banks</a></li>
+    <li><a href="solar.html">Solar</a></li>
+    <li><a href="smart-pump.html">Smart Pump</a></li>
+    <li><a href="safasol.html">SafaSol</a></li>
+    <li><a href="final-year-projects.html">FYP</a></li>
+    <li><a href="blog/">Blog</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Get a Quote</a>
+  <button class="nav-mobile-btn" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="index.html">Home</a><span class="sep">›</span><span aria-current="page">Backup Calculator</span>
+</nav>
+
+<div class="page-hero" id="main">
+  <div class="sec-eye" style="justify-content:center">Free Tool</div>
+  <h1>Router Backup <span style="color:var(--cyan)">Hours Calculator</span></h1>
+  <p>Load shedding doesn't have to mean losing your internet. This free calculator turns any power bank's numbers into a simple answer — how many hours it will actually run your WiFi router, ONT or both. Enter your battery capacity, pick the voltage and device, and the estimate updates instantly.</p>
+  <div class="note" style="max-width:640px;margin:20px auto 0;text-align:left"><strong>One-line answer:</strong> runtime ≈ battery Wh × 0.85 ÷ router watts — convert mAh to Wh first, allow ~15% for conversion loss, then divide by what your router draws.</div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CALCULATOR -->
+<section class="page-section dark" id="calc">
+  <div class="sec-eye">The Calculator</div>
+  <h2 class="sec-title">Estimate Your <span>Backup Time</span></h2>
+  <p class="sec-desc">Works live as you type — no submit button, no sign-up. Change any input and the runtime updates instantly.</p>
+  <div class="calc-card reveal">
+    <div class="calc-grid">
+      <div class="calc-fields">
+        <div class="calc-field">
+          <label for="bc-mah">Battery capacity (mAh)</label>
+          <input type="number" id="bc-mah" value="20000" min="0" step="100" inputmode="numeric"/>
+          <span class="hint">Most 20000mAh power banks are really 20000mAh at 3.7V — the voltage of the cells inside.</span>
+        </div>
+        <div class="calc-field">
+          <label for="bc-volt">Battery voltage</label>
+          <select id="bc-volt">
+            <option value="3.7" selected>3.7V — cell capacity (standard power bank)</option>
+            <option value="7.4">7.4V — 2S battery pack</option>
+            <option value="12">12V — battery pack</option>
+          </select>
+        </div>
+        <div class="calc-field">
+          <label for="bc-device">Device power draw</label>
+          <select id="bc-device">
+            <option value="8" selected>WiFi router (~8W)</option>
+            <option value="13">Router + ONT (~13W)</option>
+            <option value="5">ONT only (~5W)</option>
+            <option value="custom">Custom</option>
+          </select>
+        </div>
+        <div class="calc-field" id="bc-custom-wrap" hidden>
+          <label for="bc-custom-w">Custom power draw (W)</label>
+          <input type="number" id="bc-custom-w" value="10" min="0" step="0.5" inputmode="decimal"/>
+        </div>
+      </div>
+      <div class="calc-out">
+        <div class="out-label">Estimated runtime</div>
+        <div class="calc-big" id="bc-runtime">7 hours 52 minutes</div>
+        <div class="calc-row"><span>Battery energy</span><b id="bc-wh">74.0 Wh</b></div>
+        <div class="calc-row"><span>Usable energy (85%)</span><b id="bc-usable">62.9 Wh</b></div>
+        <p class="calc-note">Estimates assume ~85% conversion efficiency. Real runtime varies with router model and load.</p>
+      </div>
+    </div>
+    <p class="calc-note">Formula used: <code style="font-family:'Orbitron',monospace">Wh = (mAh ÷ 1000) × V</code> → <code style="font-family:'Orbitron',monospace">usable = Wh × 0.85</code> → <code style="font-family:'Orbitron',monospace">hours = usable ÷ watts</code></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- HOW THIS IS CALCULATED -->
+<section class="page-section">
+  <div class="sec-eye">The Math</div>
+  <h2 class="sec-title">How This Is <span>Calculated</span></h2>
+  <div class="prose-block">
+    <p>Start with watt-hours. A battery's energy is its capacity in milliamp-hours divided by 1000, multiplied by its voltage: <code>Wh = (mAh ÷ 1000) × V</code>. A 20000mAh power bank built on 3.7V cells stores about 74Wh — that single number is what actually decides how long your WiFi stays up.</p>
+    <p>Next, allow for conversion. Your router wants 9V or 12V, so the pack's boost converter steps the battery voltage up — and that step costs energy. Multiplying by 0.85 gives what realistically reaches the router: about 63Wh from our 74Wh example.</p>
+    <p>Finally, divide by what your router draws: <code>hours = usable Wh ÷ watts</code>. At 8W that's 63 ÷ 8 ≈ 7.9 hours. Add an ONT and the draw jumps to ~13W, cutting the same pack to under 5 hours. For the full walkthrough read our <a href="/blog/router-backup-hours.html">router backup hours guide</a>, or see the <a href="/router-power-bank.html">router power banks</a> we build for Pakistani outages.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FAQ -->
+<section class="page-section dark">
+  <div class="sec-eye" style="justify-content:center">FAQ</div>
+  <h2 class="sec-title" style="text-align:center">Backup <span>Questions</span></h2>
+  <div class="faq-list">
+    <details class="faq-item reveal">
+      <summary>How many hours will a 20000mAh power bank run a router?</summary>
+      <p>A 20000mAh power bank at 3.7V stores about 74Wh (20000 ÷ 1000 × 3.7). After allowing ~85% conversion efficiency you get roughly 63Wh usable, and an 8W WiFi router runs on that for about 7 hours 52 minutes — expect 7 to 8 hours in real use. Add an ONT and the combined draw is about 13W, which drops the same pack to roughly 4 hours 50 minutes.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>Does mAh or Wh matter more?</summary>
+      <p>Wh matters more. mAh only counts charge at a specific voltage, so a 20000mAh 3.7V pack (74Wh) holds far less energy than a 20000mAh 12V pack (240Wh). Convert to Wh first — then every battery is easy to compare, and dividing by watts gives runtime directly.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>What shortens runtime?</summary>
+      <p>Conversion losses, battery age, heat and load. We budget 85% for the boost conversion to your router's 9V or 12V input — real circuits lose 10-20%, more on cheap packs or hot days. A busy router under heavy WiFi traffic, an ONT, or a phone charging from the same pack all eat into the hours too.</p>
+    </details>
+    <details class="faq-item reveal">
+      <summary>Can it run a router and ONT together?</summary>
+      <p>Yes — if the pack can supply the combined draw. A typical WiFi router (~8W) plus an ONT (~5W) is about 13W, so a 20000mAh 3.7V pack gives roughly 4 hours 50 minutes of combined backup. Check that the pack's DC output also covers both devices' voltage and current.</p>
+    </details>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CTA Strip -->
+<section class="page-section darker" style="padding-top:60px;padding-bottom:60px;">
+  <div class="cta-strip">
+    <div class="cta-strip-text"><h3>Need a Power Bank That Covers Your Outage?</h3><p>Tell us your router model and how long your load-shedding blocks run — we'll recommend the right pack. Price on WhatsApp. We reply within 1 hour.</p></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="https://wa.me/923337085256?text=Hi%20Robotify!%20I%20want%20a%20router%20power%20bank%20recommendation.%20" class="whatsapp-btn" target="_blank" rel="noopener" style="clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="#000"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a href="/powerbanks.html" class="btn-secondary">See Power Banks →</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+    <div class="marquee-track"><span>ESP32</span><i></i><span>ARDUINO</span><i></i><span>RASPBERRY PI</span><i></i><span>ROS</span><i></i><span>OPENCV</span><i></i><span>TENSORFLOW LITE</span><i></i><span>MQTT</span><i></i><span>NODE-RED</span><i></i><span>SIM800L GSM</span><i></i><span>PZEM-004T</span><i></i><span>FUSION 360</span><i></i><span>LTSPICE</span><i></i><span>VERILOG</span><i></i><span>PCB DESIGN</span><i></i><span>SOLAR MPPT</span><i></i></div>
+    <div class="marquee-track"><span>ESP32</span><i></i><span>ARDUINO</span><i></i><span>RASPBERRY PI</span><i></i><span>ROS</span><i></i><span>OPENCV</span><i></i><span>TENSORFLOW LITE</span><i></i><span>MQTT</span><i></i><span>NODE-RED</span><i></i><span>SIM800L GSM</span><i></i><span>PZEM-004T</span><i></i><span>FUSION 360</span><i></i><span>LTSPICE</span><i></i><span>VERILOG</span><i></i><span>PCB DESIGN</span><i></i><span>SOLAR MPPT</span><i></i></div>
+  </div>
+  <div class="divider"></div>
+  <footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><img src="Robotify.png" alt="Robotify"/><p>Full-spectrum engineering solutions across robotics, IoT, solar energy, digital design and academic project support.</p><div class="footer-tagline">Innovation · Application · Solution</div></div>
+    <div><div class="footer-col-title">Services</div><ul class="footer-links"><li><a href="services.html#robotics">AI Robotics</a></li><li><a href="services.html#iot">IoT Systems</a></li><li><a href="services.html#solar">Solar Energy</a></li><li><a href="services.html#fyp">Final Year Projects</a></li><li><a href="services.html#logic">Digital Logic</a></li></ul></div>
+    <div><div class="footer-col-title">Quick Links</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="powerbanks.html">Power Banks</a></li><li><a href="router-power-bank.html">Router Power Bank</a></li><li><a href="smart-pump.html">Smart Pump</a></li><li><a href="safasol.html">SafaSol</a></li><li><a href="solar.html">Solar Energy</a></li><li><a href="final-year-projects.html">Final Year Projects</a></li><li><a href="/blog/">Blog</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><div class="footer-col-title">Contact</div><ul class="footer-links"><li><a href="tel:+923337085256">+92 333 708 5256</a></li><li><a href="mailto:info@robotify.pk">info@robotify.pk</a></li><li><a href="https://wa.me/923337085256?text=Hi%20Robotify!" target="_blank" rel="noopener">WhatsApp Us</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Robotify+Karachi" target="_blank" rel="noopener">Karachi, Pakistan</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Robotify+Karachi" target="_blank" rel="noopener">Review us on Google</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><div class="footer-copy">© 2026 ROBOTIFY — ALL RIGHTS RESERVED</div><div class="footer-copy">INNOVATION · APPLICATION · SOLUTION</div></div>
+</footer>
+<script src="shared.js" defer></script>
+<script src="chatbot.js" defer></script>
+<script>
+(function () {
+  var mahEl = document.getElementById('bc-mah');
+  var voltEl = document.getElementById('bc-volt');
+  var devEl = document.getElementById('bc-device');
+  var wrapEl = document.getElementById('bc-custom-wrap');
+  var customEl = document.getElementById('bc-custom-w');
+  var runEl = document.getElementById('bc-runtime');
+  var whEl = document.getElementById('bc-wh');
+  var useEl = document.getElementById('bc-usable');
+
+  function num(el) {
+    var v = parseFloat(el && el.value);
+    return (isFinite(v) && v > 0) ? v : 0;
+  }
+
+  function calc() {
+    if (wrapEl) wrapEl.hidden = (devEl.value !== 'custom');
+    var mah = num(mahEl);
+    var volt = parseFloat(voltEl.value);
+    if (!isFinite(volt) || volt <= 0) volt = 0;
+    var watts = (devEl.value === 'custom') ? num(customEl) : parseFloat(devEl.value);
+    if (!isFinite(watts) || watts < 0) watts = 0;
+
+    var wh = (mah / 1000) * volt;
+    var usable = wh * 0.85;
+
+    whEl.textContent = wh.toFixed(1) + ' Wh';
+    useEl.textContent = usable.toFixed(1) + ' Wh';
+
+    if (watts > 0 && usable > 0) {
+      var h = usable / watts;
+      var hours = Math.floor(h);
+      var mins = Math.round((h - hours) * 60);
+      if (mins === 60) { hours += 1; mins = 0; }
+      runEl.textContent = hours + ' hours ' + mins + ' minutes';
+    } else {
+      runEl.textContent = '—';
+    }
+  }
+
+  [mahEl, voltEl, devEl, customEl].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener('input', calc);
+    el.addEventListener('change', calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
