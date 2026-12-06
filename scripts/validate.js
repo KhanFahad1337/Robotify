@@ -84,7 +84,7 @@ for (const [f, html] of Object.entries(pages)) {
       if (file.endsWith('/')) file += 'index.html';
     }
     if (file === null) continue;
-    if (/\.(css|js|png|jpg|jpeg|svg|ico|webp|gif|pdf|txt|xml|mp4|webm|woff2?)$/i.test(file)) {
+    if (/\.(css|js|png|jpg|jpeg|svg|ico|webp|gif|pdf|txt|xml|json|webmanifest|mp4|webm|woff2?)$/i.test(file)) {
       if (!fs.existsSync(path.join(ROOT, file))) err(f, 'missing asset: ' + file);
       continue;
     }

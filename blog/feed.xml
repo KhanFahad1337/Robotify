@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Robotify Blog — Guides &amp; Tutorials</title>
+    <link>https://robotify.pk/blog/</link>
+    <description>Practical, no-fluff answers about router backup power, load-shedding, solar panel care and building things — written by the Robotify team in Karachi.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://robotify.pk/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Robot vs Manual Solar Panel Cleaning: Which Works Better?</title>
+      <link>https://robotify.pk/blog/robot-vs-manual-solar-cleaning.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/robot-vs-manual-solar-cleaning.html</guid>
+      <description>Manual cloth, hose water or robotic brush? Side-by-side comparison of consistency, water use, roof safety, time and best-fit array size — with honest guidance.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to Clean Solar Panels Safely (Step-by-Step)</title>
+      <link>https://robotify.pk/blog/how-to-clean-solar-panels.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/how-to-clean-solar-panels.html</guid>
+      <description>How to clean solar panels safely: cool morning hours, soft brush and mild soap, top to bottom. What to avoid, roof safety, and when to hire a service.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Often Should You Clean Solar Panels in Dusty Cities?</title>
+      <link>https://robotify.pk/blog/how-often-clean-solar-panels.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/how-often-clean-solar-panels.html</guid>
+      <description>In dusty cities like Karachi, clean solar panels every 2-4 weeks; in cleaner areas 2-3 times a year. Rain is not enough — it leaves dust film and streaks.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How Much Power Does Dust Cost Your Solar Panels?</title>
+      <link>https://robotify.pk/blog/does-dust-affect-solar-output.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/does-dust-affect-solar-output.html</guid>
+      <description>Dust soiling typically costs solar panels 5-25% of output, and heavily soiled arrays in dusty areas can lose more. Why dust blocks light, and how to win the power back.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to Check Your Router's Voltage Before Buying a Power Bank</title>
+      <link>https://robotify.pk/blog/check-router-voltage.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/check-router-voltage.html</guid>
+      <description>Two numbers on a label decide compatibility. A 2-minute guide to reading your router or adapter label, what volts and amps mean, and how to avoid the mistakes that damage gear.</description>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mini UPS vs Power Bank vs UPS — Which Does Your Router Need?</title>
+      <link>https://robotify.pk/blog/mini-ups-vs-power-bank.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/mini-ups-vs-power-bank.html</guid>
+      <description>Three products, three jobs. A side-by-side comparison of mini UPS, router power bank and full UPS: outputs, switchover, runtime, portability — plus clear 'buy this if' guidance.</description>
+      <pubDate>Sun, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Router Power Bank Backup Hours: How Long Will Your WiFi Last?</title>
+      <link>https://robotify.pk/blog/router-backup-hours.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/router-backup-hours.html</guid>
+      <description>mAh doesn't equal runtime. The simple Wh formula for router backup hours, worked examples for 6W-12W routers, combined ONT + router loads, and tips to stretch every charge.</description>
+      <pubDate>Sun, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to Keep Your WiFi On During Load Shedding in Karachi</title>
+      <link>https://robotify.pk/blog/load-shedding-router-backup.html</link>
+      <guid isPermaLink="true">https://robotify.pk/blog/load-shedding-router-backup.html</guid>
+      <description>Why your internet dies during load-shedding — and every realistic way to keep WiFi running: router power banks, mini UPS, full UPS, hotspots. Compared with real backup hours for Karachi.</description>
+      <pubDate>Sun, 26 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
