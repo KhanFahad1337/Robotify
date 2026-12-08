@@ -250,6 +250,15 @@ h1.hero-h1{
 /* EMBEDDED BLUEPRINT SHOWCASE (home) */
 .bp-showcase{padding-top:56px;padding-bottom:64px;text-align:center;}
 .bp-showcase .sec-eye{justify-content:center;margin-bottom:28px;}
+/* Free tools */
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:920px;margin:44px auto 0;}
+.tool-card{display:block;padding:30px 28px;border-radius:14px;text-decoration:none;background:linear-gradient(165deg,rgba(255,255,255,0.05),rgba(255,255,255,0.015));border:1px solid var(--glass-border);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);transition:transform .3s,border-color .3s;}
+.tool-card:hover{transform:translateY(-4px);border-color:rgba(0,212,255,0.35);}
+.tool-ico{width:52px;height:52px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(0,212,255,0.07);border:1px solid rgba(0,212,255,0.25);margin-bottom:18px;}
+.tool-card h3{font-family:'Rajdhani',sans-serif;font-size:19px;font-weight:700;letter-spacing:.03em;color:#edf5fa;margin-bottom:10px;}
+.tool-card p{font-size:14px;color:var(--muted);line-height:1.7;margin:0 0 16px;}
+.tool-cta{font-family:'Rajdhani',sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);}
+@media(max-width:760px){.tool-grid{grid-template-columns:1fr;}}
 .bp-big{
   max-width:860px;margin:0 auto;padding:26px 28px 18px;border-radius:16px;text-align:left;
   border:1px solid rgba(0,212,255,0.22);
@@ -377,7 +386,7 @@ h1.hero-h1{
     <li><a href="final-year-projects.html">FYP</a></li>
     <li><a href="blog/">Blog</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li>
   </ul>
   <a href="contact.html" class="nav-cta">Get a Quote</a>
   <button class="nav-mobile-btn" aria-label="Menu" aria-controls="nav-links" aria-expanded="false">
@@ -848,6 +857,29 @@ h1.hero-h1{
       <div class="why-item"><div class="why-ico"><svg width="18" height="18" fill="none" stroke="var(--amber)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="why-title">Quality Guaranteed</div><div class="why-desc">Every project is tested rigorously — we only deliver when we're confident it works.</div></div></div>
       <div class="why-item"><div class="why-ico"><svg width="18" height="18" fill="none" stroke="var(--green)" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><div class="why-title">Dedicated Support</div><div class="why-desc">Post-delivery support and guidance so you're never left on your own.</div></div></div>
     </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TOOLS -->
+<section class="page-section">
+  <div class="sec-eye" style="justify-content:center">Free Tools</div>
+  <h2 class="sec-title" style="text-align:center">Calculators That <span>Save You Money</span></h2>
+  <p class="sec-desc">No sign-up, no fluff — instant answers before you buy or book.</p>
+  <div class="tool-grid">
+    <a class="tool-card reveal" href="backup-calculator.html">
+      <div class="tool-ico"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="var(--cyan)" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><rect x="8" y="5" width="8" height="4" rx="1"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><circle cx="9" cy="17" r="1"/><circle cx="15" cy="17" r="1"/></svg></div>
+      <h3>Router Backup Hours Calculator</h3>
+      <p>Find out exactly how long any power bank will keep your WiFi alive through load-shedding — before you buy.</p>
+      <span class="tool-cta">Open calculator →</span>
+    </a>
+    <a class="tool-card reveal" href="solar-dust-calculator.html">
+      <div class="tool-ico"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="var(--cyan)" stroke-width="1.5"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
+      <h3>Solar Dust-Loss Estimator</h3>
+      <p>See in rupees what dust is costing your solar output every month — and when a cleaning pays for itself.</p>
+      <span class="tool-cta">Open estimator →</span>
+    </a>
   </div>
 </section>
 

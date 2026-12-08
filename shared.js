@@ -180,6 +180,22 @@ document.addEventListener('click',function(e){
 },true);
 
 // ── Ambassador referral (?ref=) for campus reps
+// Lazy-load videos when near the viewport (saves heavy downloads until needed)
+document.querySelectorAll('video[data-src]').forEach(v=>{
+  if(!('IntersectionObserver' in window)){v.src=v.dataset.src;v.load();return;}
+  const io=new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      if(e.isIntersecting){
+        v.src=v.dataset.src;
+        v.load();
+        if(v.hasAttribute('autoplay')) v.play().catch(()=>{});
+        io.disconnect();
+      }
+    });
+  },{rootMargin:'300px'});
+  io.observe(v);
+});
+
 (function(){
   var ref=new URLSearchParams(location.search).get('ref');
   if(ref&&typeof gtag==='function'){
